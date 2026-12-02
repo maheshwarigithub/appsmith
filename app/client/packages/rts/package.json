@@ -15,7 +15,7 @@
     "start": "./start-server.sh"
   },
   "dependencies": {
-    "@llamaindex/readers": "2.0.0",
+    "@llamaindex/readers": "3.1.22",
     "@opentelemetry/exporter-trace-otlp-http": "^0.54.2",
     "@opentelemetry/instrumentation": "^0.54.2",
     "@opentelemetry/instrumentation-http": "^0.54.2",
